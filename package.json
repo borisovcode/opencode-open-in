@@ -1,7 +1,7 @@
 {
   "name": "opencode-open-in",
-  "version": "0.1.1",
-  "description": "OpenCode Desktop GUI plugin that puts the native \"Open in\" button in the session header and adds editor, file manager and copy-path actions to the project menu and command palette.",
+  "version": "0.2.0",
+  "description": "OpenCode Desktop GUI plugin that opens the project, files, lines and terminals in your editor, adds Git hosting links and supports Remote-SSH, from the session header, project menu and command palette.",
   "keywords": [
     "opencode",
     "opencode-plugin",
@@ -40,6 +40,7 @@
   },
   "devDependencies": {
     "@opencode/plugin": "2.2.6",
+    "@types/node": "^26.6.11",
     "solid-js": "^1.9.0",
     "typescript": "^7.0.2",
     "vite": "^7.0.0",
