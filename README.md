@@ -1,5 +1,9 @@
 # opencode-open-in
 
+[![CI](https://github.com/borisovcode/opencode-open-in/actions/workflows/ci.yml/badge.svg)](https://github.com/borisovcode/opencode-open-in/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/borisovcode/opencode-open-in?style=social)](https://github.com/borisovcode/opencode-open-in)
+
 > OpenCode Desktop GUI plugin that opens the project, files, lines and terminals in your editor, adds GitHub/GitLab links and supports Remote-SSH — from the session header, project menu and command palette.
 
 [Features](#features) · [Requirements](#requirements) · [Install](#install) · [Usage](#usage) · [Options](#options) · [Settings](#settings) · [Development](#development) · [Roadmap](#roadmap) · [License](#license)
