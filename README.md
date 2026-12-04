@@ -4,6 +4,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/borisovcode/opencode-open-in?style=social)](https://github.com/borisovcode/opencode-open-in)
 
+[English](README.md) · [Русский](#русский)
+
 > OpenCode Desktop GUI plugin that opens the project, files, lines and terminals in your editor, adds GitHub/GitLab links and supports Remote-SSH — from the session header, project menu and command palette.
 
 [Features](#features) · [Requirements](#requirements) · [Install](#install) · [Usage](#usage) · [Options](#options) · [Settings](#settings) · [Development](#development) · [Roadmap](#roadmap) · [License](#license)
@@ -240,3 +242,55 @@ npm publish
 ## License
 
 [MIT](LICENSE)
+
+---
+
+## Русский
+
+Кратко по-русски; полные детали — в английской части выше.
+
+OpenCode Desktop V2 спрятал кнопку «Open in» в панель Review. Плагин возвращает её в шапку сессии и добавляет открытие файла на нужной строке, терминал, ссылки на GitHub/GitLab и Remote-SSH.
+
+### Возможности
+
+- кнопка Open in в шапке сессии и меню проекта;
+- палитра команд: проект, файл, файл из Review на строке, изменённые файлы, терминал;
+- действия в конце таб-стрипа правой панели;
+- терминал в корне проекта или папке файла;
+- ссылки на GitHub/GitLab, включая self-hosted, на файл и строку;
+- Remote-SSH для удалённых сессий;
+- свои редакторы с аргументами (`{file}`, `{line}`, `{column}`, `{target}`, `{dir}`);
+- интерфейс на английском и русском.
+
+### Установка
+
+```sh
+opencode plugin add opencode-open-in
+```
+
+Или локально:
+
+```jsonc title="~/.config/opencode/opencode.json"
+{
+  "$schema": "https://opencode.ai/config.json",
+  "plugins": ["/home/me/Projects/opencode-open-in"]
+}
+```
+
+### Настройки
+
+**Settings → General → Open in**: шапка сессии, меню проекта, titlebar, действия Review, code-блоки и редактор по умолчанию.
+
+### Свои редакторы и Remote-SSH
+
+Настраиваются через `options` в `opencode.json`. Полный пример — в английской секции [Options](#options).
+
+### Разработка
+
+```sh
+bun install
+bun run check
+bun run watch
+```
+
+Лицензия: [MIT](LICENSE).
