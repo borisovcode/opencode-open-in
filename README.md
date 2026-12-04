@@ -239,6 +239,12 @@ npm publish
 - The GUI plugin API is experimental. After a major OpenCode Desktop update, rebuild the bundle; if contract, slot or Ipc names change, the plugin may need a small update.
 - The plugin declares no server part. It adds desktop UI and a desktop main-process entry only.
 
+## More from BORISOVCODE
+
+- [Gitflow Navigator](https://github.com/borisovcode/gitflow-navigator) — Git Flow
+  UI for JetBrains IDEs (IntelliJ IDEA, WebStorm, PyCharm), a maintained
+  replacement for the abandoned Git Flow Integration plugin.
+
 ## License
 
 [MIT](LICENSE)
@@ -292,5 +298,11 @@ bun install
 bun run check
 bun run watch
 ```
+
+### Другое от BORISOVCODE
+
+- [Gitflow Navigator](https://github.com/borisovcode/gitflow-navigator) — Git Flow
+  UI для JetBrains IDE (IntelliJ IDEA, WebStorm, PyCharm), поддерживаемая замена
+  заброшенному Git Flow Integration.
 
 Лицензия: [MIT](LICENSE).
